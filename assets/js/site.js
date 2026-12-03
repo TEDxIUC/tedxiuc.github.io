@@ -118,6 +118,7 @@
       both({ en: "The TEDx program on TED.com", tr: "TED.com'da TEDx programı" }) + "</a></li>" +
       '<li><a href="about.html">' + both({ en: "About TED and TEDx", tr: "TED ve TEDx hakkında" }) + "</a></li>" +
       '<li><a href="sponsors.html">' + both({ en: "Sponsors", tr: "Sponsorlar" }) + "</a></li>" +
+      '<li><a href="https://www.instagram.com/tedxiuc/" target="_blank" rel="noopener">Instagram · @tedxiuc</a></li>' +
       "</ul></div>" +
       "</div>" +
       /* Required by the TEDx rules, word for word, on every page. */
