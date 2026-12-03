@@ -14,7 +14,11 @@ Plain HTML and CSS, no build step, in English and Turkish.
 - `about.html`: About TEDxIUC, the required "About TEDx" and "About TED" texts,
   and the team.
 - `sponsors.html`, `contact.html`, `404.html`.
-- `assets/css/style.css`: all styling. Colours are at the top under `:root`.
+- `assets/css/style.css`: all styling. Colours are at the top under `:root`:
+  TEDx black, white and red, plus the university's navy `#122539` and gold
+  `#D5A940` from its [corporate identity guide](https://kurumsaliletisim.iuc.edu.tr/tr/content/kurumsal-kimlik-kilavuzu/universite-logolarimiz).
+  The header and footer stay black because the TEDx logo may only sit on solid
+  black or white. Gold is for use on navy only; red is not for text on navy.
 - `assets/js/site.js`: the header menu, the footer and the language switch,
   shared by every page. Edit the `NAV` list there to change the menu.
 

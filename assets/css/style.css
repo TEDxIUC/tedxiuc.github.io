@@ -1,9 +1,19 @@
 /* TEDxIUC — all styling.
-   Colours follow the TEDx palette: black, white and TEDx red (#EB0028), which
-   passes WCAG AA on both white (4.6:1) and pure black (4.56:1). */
+   Two palettes meet here.
+   - TEDx: black, white and TEDx red (#EB0028). The header and footer stay
+     black because the official TEDx logo may only sit on solid black or white.
+     Red passes WCAG AA on white (4.6:1) and black (4.56:1), so it is kept for
+     buttons, links and chips on light backgrounds.
+   - Istanbul University-Cerrahpaşa, from its corporate identity guide (2022):
+     navy #122539 (Pantone 539 C) and gold #D5A940. Navy fills the page heroes
+     and the shaded bands; gold is used only on navy (7.1:1). Gold on white is
+     2.2:1 and red on navy 3.4:1, so neither is used for text. */
 
 :root {
   --red: #EB0028;
+  --navy: #122539;
+  --gold: #D5A940;
+  --on-navy-2: #bdc6d1;
   --black: #000;
   --ink: #111;
   --ink-2: #444;
@@ -27,7 +37,7 @@ img { max-width: 100%; height: auto; }
 a { color: inherit; text-decoration-color: var(--red); text-underline-offset: .18em; text-decoration-thickness: 1.5px; }
 a:hover { color: var(--red); }
 :focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
-h1, h2, h3, h4 { line-height: 1.15; letter-spacing: -.02em; margin: 0 0 .6rem; }
+h1, h2, h3, h4 { line-height: 1.15; letter-spacing: -.02em; margin: 0 0 .6rem; color: var(--navy); }
 h1 { font-size: clamp(2.3rem, 1.6rem + 3.4vw, 4.2rem); font-weight: 800; letter-spacing: -.035em; }
 h2 { font-size: clamp(1.5rem, 1.2rem + 1.3vw, 2.1rem); font-weight: 750; }
 h3 { font-size: 1.15rem; font-weight: 700; }
@@ -90,16 +100,22 @@ html[lang="en"] [data-lang="tr"], html[lang="tr"] [data-lang="en"] { display: no
 }
 
 /* ------------------------------------------------------------------ hero -- */
-.hero { background: var(--black); color: var(--on-dark); padding: clamp(3rem, 2rem + 6vw, 6.5rem) 0 clamp(2.6rem, 2rem + 4vw, 5rem); }
-.hero .eyebrow { color: var(--red); }
-.hero p { color: var(--on-dark-2); max-width: 46rem; font-size: 1.12rem; }
+.hero { background: var(--navy); color: var(--on-dark); padding: clamp(3rem, 2rem + 6vw, 6.5rem) 0 clamp(2.6rem, 2rem + 4vw, 5rem); }
+.hero h1 { color: var(--on-dark); }
+.hero .eyebrow { color: var(--gold); }
+.hero p { color: var(--on-navy-2); max-width: 46rem; font-size: 1.12rem; }
 .hero .meta { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; margin: 1.4rem 0 1.8rem; color: var(--on-dark); font-weight: 600; }
-.hero .meta > span::before { content: ""; display: inline-block; width: .5rem; height: .5rem; background: var(--red); margin-right: .55rem; vertical-align: .1em; }
+.hero .meta > span::before { content: ""; display: inline-block; width: .5rem; height: .5rem; background: var(--gold); margin-right: .55rem; vertical-align: .1em; }
 .eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: .8rem; }
 
 /* --------------------------------------------------------------- content -- */
 section { padding: clamp(2.6rem, 2rem + 3vw, 4.5rem) 0; }
-section.alt { background: var(--bg-2); border-block: 1px solid var(--line); }
+section.alt { background: var(--navy); color: var(--on-dark); }
+section.alt > .wrap > h2, section.alt .section-head h2, section.alt .prose > h2 { color: var(--on-dark); }
+section.alt .card, section.alt .required-text { color: var(--ink); }
+section.alt .prose a:not(.btn) { color: var(--on-dark); text-decoration-color: var(--gold); }
+section.alt .prose a:not(.btn):hover { color: var(--gold); }
+section.alt .required-text { border-left-color: var(--gold); }
 .section-head { max-width: 46rem; margin-bottom: 1.8rem; }
 .lede { font-size: 1.12rem; color: var(--ink-2); }
 .prose { max-width: 46rem; }
