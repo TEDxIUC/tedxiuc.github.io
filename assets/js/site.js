@@ -60,7 +60,10 @@
     header.outerHTML =
       '<a class="skip" href="#main">' + both({ en: "Skip to content", tr: "İçeriğe geç" }) + "</a>" +
       '<header class="site-header"><div class="wrap">' +
-      '<a class="brand" href="index.html"' + (here === "index.html" ? ' aria-current="page"' : "") + ">TEDxIUC</a>" +
+      /* The official logo from TED's generator, unaltered: the white-text
+         version, since TEDx logos may only sit on solid black or white. */
+      '<a class="brand" href="index.html"' + (here === "index.html" ? ' aria-current="page"' : "") + ">" +
+      '<img src="/assets/img/tedxiuc-logo-white.png" alt="TEDxIUC" width="1407" height="440"></a>' +
       '<nav class="nav" id="nav" aria-label="Main"><ul class="nav-list">' + items + "</ul></nav>" +
       '<button class="lang-btn" type="button">TR</button>' +
       '<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">' +
@@ -104,7 +107,7 @@
   if (footer) {
     footer.outerHTML =
       '<footer class="site-footer"><div class="wrap">' +
-      '<p class="foot-brand">TEDxIUC</p>' +
+      '<p class="foot-brand"><img src="/assets/img/tedxiuc-logo-white.png" alt="TEDxIUC" width="1407" height="440"></p>' +
       '<div class="cols3">' +
       "<div><h4>" + both({ en: "Host", tr: "Ev sahibi" }) + "</h4><p>Istanbul University-Cerrahpaşa<br>" +
       both({ en: "Avcılar Campus, Istanbul", tr: "Avcılar Kampüsü, İstanbul" }) + "</p></div>" +

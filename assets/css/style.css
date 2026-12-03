@@ -54,10 +54,11 @@ html[lang="en"] [data-lang="tr"], html[lang="tr"] [data-lang="en"] { display: no
 /* ---------------------------------------------------------------- header -- */
 .site-header { position: sticky; top: 0; z-index: 100; background: var(--black); color: var(--on-dark); height: var(--header-h); }
 .site-header .wrap { display: flex; align-items: center; gap: 1rem; height: 100%; }
-.brand { font-weight: 800; font-size: 1.3rem; letter-spacing: -.03em; text-decoration: none; margin-right: auto; white-space: nowrap; }
+.brand { display: block; margin-right: auto; line-height: 0; }
+.brand img { height: 56px; width: auto; }
 .brand:hover { color: var(--on-dark); }
-/* Plain text until the official logo from TED's generator replaces it: the
-   TEDx logo may not be imitated. */
+/* The logo files carry TED's own clear space around the mark, so they are
+   shown whole and never cropped or recoloured. */
 .nav-list { display: flex; align-items: center; gap: .2rem; list-style: none; margin: 0; padding: 0; }
 .nav-list a, .nav-group {
   display: block; padding: .5rem .75rem; border-radius: 6px; border: 0; background: none;
@@ -153,12 +154,14 @@ a.card:hover { border-color: var(--red); color: inherit; transform: translateY(-
 .required-text { border-left: 3px solid var(--red); background: var(--bg-2); padding: 1rem 1.2rem; border-radius: 0 var(--r) var(--r) 0; }
 .required-text .tba { display: block; }
 .logo-slot { display: grid; place-items: center; min-height: 8rem; border: 2px dashed var(--line); border-radius: var(--r); color: var(--ink-3); font-size: .9rem; text-align: center; padding: 1rem; }
+.event-logo img { width: 100%; height: auto; max-width: 22rem; }
 
 /* ---------------------------------------------------------------- footer -- */
 .site-footer { background: var(--black); color: var(--on-dark-2); padding: 2.8rem 0 2rem; font-size: .92rem; }
 .site-footer a { color: var(--on-dark); }
 .site-footer a:hover { color: var(--red); }
-.foot-brand { color: var(--on-dark); font-weight: 800; font-size: 1.25rem; letter-spacing: -.03em; }
+.foot-brand { margin: 0 0 0 -.4rem; line-height: 0; }
+.foot-brand img { height: 84px; width: auto; }
 .cols3 { display: grid; gap: 1.6rem; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); margin: 1.2rem 0 1.8rem; }
 .site-footer h4 { color: var(--on-dark); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .7rem; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }

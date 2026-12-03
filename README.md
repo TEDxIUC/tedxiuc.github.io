@@ -43,8 +43,19 @@ remembers the choice. Page titles come from `data-title-en` and
 Items still open are marked `class="tba"`; search the project for `tba` to
 find them all. The official TED texts ("What is TEDx?", "About TEDx",
 "About TED") sit in `required-text` boxes and must be pasted exactly as TED
-supplies them. The event logos go in the `logo-slot` boxes, made with TED's
-[TEDx logo generator](https://landing-pages.ted.com/tedx-logo-generator/index.html).
+supplies them. 
+## Logo
+
+`assets/img/` holds the official TEDxIUC logo exactly as TED's
+[TEDx logo generator](https://landing-pages.ted.com/tedx-logo-generator/index.html)
+made it, on a transparent background with its clear space built in:
+
+- `tedxiuc-logo-white.png`: white "IUC", for black backgrounds (header, footer).
+- `tedxiuc-logo-black.png`: black "IUC", for white backgrounds (event pages).
+
+Never crop, recolour or redraw them, and only place them on solid black or
+white. If TED issues separate logos for an event name (such as TEDxIUC Live),
+add them here and use them on that event's page.
 
 ## TEDx rules this site must keep
 
